@@ -1,0 +1,119 @@
+html,body{
+    padding: 0%;
+    margin: 0%;
+    height: 95%;
+}
+
+
+section:first-of-type h2{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 135px;
+    position: relative;
+    z-index: 1;
+    font-family: "Literata", serif;
+}
+
+.square {
+    width: 65vh;
+    height: 90vh;
+    background-color: rgb(47, 72, 234);
+    opacity: 0.8;
+    border: 4px solid #000;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 5%;
+}
+
+body{
+    background: linear-gradient(45deg, #add8e6, #00008b);
+    background-size: 200% 200%;
+    animation: gradient-flow 5s ease-in-out infinite;
+}
+
+@keyframes gradient-flow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.square1{
+    width: 80%;
+    height: 50px;
+    background-color: #ffffff;
+    border-radius: 5%;
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px;
+    font-family: "Literata", serif;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    border: 1.5px solid #000000;
+    box-shadow: 0 0 5px rgba(21, 2, 117, 0.5);
+    outline: none;
+    display: block;
+    margin: 2rem auto;
+    background-color: #fff8dc;
+}
+
+.square1:focus {
+  border-color: #070245;
+  box-shadow: 0 0 8px rgba(11, 1, 79, 0.8);
+}
+.styling_add_event, .styling_reset_event {
+    width: 20%;
+    height: 40px;
+    background-color: #1629a5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+    font-size: 1rem;
+    position: absolute;
+    top: 40%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    box-shadow: 2px 3px 3px whitesmoke;
+}
+.styling_add_event:hover ,.styling_reset_event:hover {
+    background-color: #0b1464;
+    box-shadow: 2px 2px #ffffff;
+}
+.styling_reset_event {
+    left: 75%;
+}
+.todo-list {
+    position: absolute;
+    top: 45%; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-height: 35%;
+    overflow-y: auto;
+    margin-top: 10px;
+}
+
+.todo-item {
+    background-color: #fff8dc;
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 5px 0;
+    font-family: "Literata", serif;
+    font-size: 1rem;
+    box-shadow: 0 0 5px rgba(21, 2, 117, 0.5);
+}
+
