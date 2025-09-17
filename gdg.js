@@ -56,7 +56,7 @@ function addTodo(text) {
     todos.push({ text, date });
 
     if (todos.length === 6) {
-        alert("You reached 6 events. The list has been reset.");
+        alert("You reached 5 events. The list has been reset.");
         todos = [];
     }
 
@@ -75,3 +75,4 @@ resetButton.addEventListener("click", () => {
     todos = [];
     renderTodos();
 });
+
