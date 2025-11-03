@@ -1,7 +1,7 @@
 html,body{
     padding: 0%;
     margin: 0%;
-    height: 95%;
+    height: 95%;    
 }
 
 
@@ -101,8 +101,9 @@ body{
     left: 50%;
     transform: translateX(-50%);
     width: 80%;
-    max-height: calc(100vh - 320px);
+    max-height: calc(50% - 10px);
     overflow-y: auto;
+    overflow-x: hidden;
     margin-top: 10px;
 }
 
@@ -115,5 +116,6 @@ body{
     font-family: "Literata", serif;
     font-size: 1rem;
     box-shadow: 0 0 5px rgba(21, 2, 117, 0.5);
+    overflow-wrap: break-word;
+    word-break: break-all;
 }
-
